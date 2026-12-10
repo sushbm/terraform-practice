@@ -42,3 +42,8 @@ Thumbs.db
 
 # Terraform dependency lock file
 .terraform.lock.hcl
+
+Terraform-final
+Terraform-final.pub
+Terraform-new
+Terraform-new.pub
