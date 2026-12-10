@@ -149,15 +149,15 @@ provisioner "remote-exec" {
     private_key = file("C:/Terraform/terraform-practice/Terraform-final")
     
   }
-}
 
     inline = [ 
       "echo 'hello from Sushmitha' >> /home/ec2-user/file200"
       ]
 }
-     
+
 
   triggers = {
     always_run = timestamp()
   } 
+}
   
