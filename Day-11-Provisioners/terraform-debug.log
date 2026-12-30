@@ -1,0 +1,131 @@
+2026-12-17T15:23:10.857+0530 [INFO]  Terraform version: 1.17.2
+2026-12-17T15:23:11.058+0530 [DEBUG] using github.com/hashicorp/go-tfe v1.112.0
+2026-12-17T15:23:11.058+0530 [DEBUG] using github.com/hashicorp/hcl/v2 v2.24.0
+2026-12-17T15:23:11.058+0530 [DEBUG] using github.com/hashicorp/terraform-svchost v0.2.1
+2026-12-17T15:23:11.058+0530 [DEBUG] using github.com/zclconf/go-cty v1.18.1
+2026-12-17T15:23:11.058+0530 [INFO]  Go runtime version: go1.26.10
+2026-12-17T15:23:11.058+0530 [INFO]  CLI args: []string{"C:\\Terraform\\terraform.exe", "plan"}
+2026-12-17T15:23:11.066+0530 [DEBUG] Attempting to open CLI config file: C:\Users\7991s\AppData\Roaming\terraform.rc
+2026-12-17T15:23:11.074+0530 [DEBUG] File doesn't exist, but doesn't need to. Ignoring.
+2026-12-17T15:23:11.075+0530 [DEBUG] ignoring non-existing provider search directory terraform.d/plugins
+2026-12-17T15:23:11.075+0530 [DEBUG] ignoring non-existing provider search directory C:\Users\7991s\AppData\Roaming\terraform.d\plugins
+2026-12-17T15:23:11.077+0530 [DEBUG] ignoring non-existing provider search directory C:\Users\7991s\AppData\Roaming\HashiCorp\Terraform\plugins
+2026-12-17T15:23:11.078+0530 [INFO]  CLI command args: []string{"plan"}
+2026-12-17T15:24:13.343+0530 [DEBUG] checking for provisioner in "."
+2026-12-17T15:24:13.343+0530 [DEBUG] checking for provisioner in "C:\\Terraform"
+2026-12-17T15:24:13.947+0530 [INFO]  backend/local: starting Plan operation
+2026-12-17T15:24:14.660+0530 [DEBUG] Using GOMAXPROCS=4 for policy evaluation parallelism
+2026-12-17T15:24:14.792+0530 [DEBUG] Using GOMAXPROCS=4 for policy evaluation parallelism
+2026-12-17T15:24:17.326+0530 [DEBUG] ReferenceTransformer: "" references: []
+2026-12-17T15:24:17.916+0530 [DEBUG] Starting graph walk: walkInit
+2026-12-17T15:24:20.700+0530 [DEBUG] created provider logger: level=debug
+2026-12-17T15:24:20.829+0530 [INFO]  provider: configuring client automatic mTLS
+2026-12-17T15:24:22.362+0530 [DEBUG] provider: starting plugin: path=.terraform/providers/registry.terraform.io/hashicorp/aws/6.75.0/windows_amd64/terraform-provider-aws_v6.75.0_x5.exe args=[".terraform/providers/registry.terraform.io/hashicorp/aws/6.75.0/windows_amd64/terraform-provider-aws_v6.75.0_x5.exe"]
+2026-12-17T15:24:22.493+0530 [DEBUG] provider: plugin started: path=.terraform/providers/registry.terraform.io/hashicorp/aws/6.75.0/windows_amd64/terraform-provider-aws_v6.75.0_x5.exe pid=18484
+2026-12-17T15:24:23.389+0530 [DEBUG] provider: waiting for RPC address: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.75.0/windows_amd64/terraform-provider-aws_v6.75.0_x5.exe
+2026-12-17T15:24:38.690+0530 [DEBUG] provider.terraform-provider-aws_v6.75.0_x5.exe: Starting github.com/hashicorp/terraform-provider-aws@6.75.0 (go1.27.4)...
+2026-12-17T15:24:38.690+0530 [DEBUG] provider.terraform-provider-aws_v6.75.0_x5.exe: Creating Terraform AWS Provider (SDKv2-style)...
+2026-12-17T15:24:38.690+0530 [DEBUG] provider.terraform-provider-aws_v6.75.0_x5.exe: Initializing Terraform AWS Provider (SDKv2-style)...
+2026-12-17T15:24:38.917+0530 [DEBUG] provider.terraform-provider-aws_v6.75.0_x5.exe: Creating Terraform AWS Provider (Framework-style)...
+2026-12-17T15:24:38.920+0530 [DEBUG] provider.terraform-provider-aws_v6.75.0_x5.exe: Initializing Terraform AWS Provider (Framework-style)...
+2026-12-17T15:24:39.105+0530 [DEBUG] provider.terraform-provider-aws_v6.75.0_x5.exe: configuring server automatic mTLS: timestamp="2026-12-17T15:24:38.970+0530"
+2026-12-17T15:24:39.420+0530 [DEBUG] provider.terraform-provider-aws_v6.75.0_x5.exe: plugin address: address=127.0.0.1:10000 network=tcp timestamp="2026-12-17T15:24:39.420+0530"
+2026-12-17T15:24:39.454+0530 [DEBUG] provider: using plugin: version=5
+2026-12-17T15:25:02.167+0530 [DEBUG] provider.stdio: received EOF, stopping recv loop: err="rpc error: code = Unavailable desc = error reading from server: EOF"
+2026-12-17T15:25:02.183+0530 [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.75.0/windows_amd64/terraform-provider-aws_v6.75.0_x5.exe id=18484
+2026-12-17T15:25:02.244+0530 [DEBUG] provider: plugin exited
+2026-12-17T15:25:02.244+0530 [DEBUG] created provider logger: level=debug
+2026-12-17T15:25:02.244+0530 [INFO]  provider: configuring client automatic mTLS
+2026-12-17T15:25:02.251+0530 [DEBUG] provider: starting plugin: path=.terraform/providers/registry.terraform.io/hashicorp/null/3.3.2/windows_amd64/terraform-provider-null_v3.3.2_x5.exe args=[".terraform/providers/registry.terraform.io/hashicorp/null/3.3.2/windows_amd64/terraform-provider-null_v3.3.2_x5.exe"]
+2026-12-17T15:25:05.201+0530 [DEBUG] provider: plugin started: path=.terraform/providers/registry.terraform.io/hashicorp/null/3.3.2/windows_amd64/terraform-provider-null_v3.3.2_x5.exe pid=10316
+2026-12-17T15:25:05.202+0530 [DEBUG] provider: waiting for RPC address: plugin=.terraform/providers/registry.terraform.io/hashicorp/null/3.3.2/windows_amd64/terraform-provider-null_v3.3.2_x5.exe
+2026-12-17T15:25:06.051+0530 [INFO]  provider.terraform-provider-null_v3.3.2_x5.exe: configuring server automatic mTLS: timestamp="2026-12-17T15:25:06.050+0530"
+2026-12-17T15:25:06.066+0530 [DEBUG] provider: using plugin: version=5
+2026-12-17T15:25:06.066+0530 [DEBUG] provider.terraform-provider-null_v3.3.2_x5.exe: plugin address: address=127.0.0.1:10000 network=tcp timestamp="2026-12-17T15:25:06.066+0530"
+2026-12-17T15:25:06.176+0530 [DEBUG] No provider meta schema returned
+2026-12-17T15:25:06.176+0530 [DEBUG] provider.stdio: received EOF, stopping recv loop: err="rpc error: code = Unavailable desc = error reading from server: EOF"
+2026-12-17T15:25:06.196+0530 [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/hashicorp/null/3.3.2/windows_amd64/terraform-provider-null_v3.3.2_x5.exe id=10316
+2026-12-17T15:25:06.301+0530 [DEBUG] provider: plugin exited
+2026-12-17T15:25:06.654+0530 [DEBUG] Building and walking validate graph
+2026-12-17T15:25:07.008+0530 [DEBUG] adding implicit provider configuration provider["registry.terraform.io/hashicorp/null"], implied first by null_resource.run_script
+2026-12-17T15:25:07.061+0530 [DEBUG] ProviderTransformer: "aws_internet_gateway.my_igw" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-12-17T15:25:07.061+0530 [DEBUG] ProviderTransformer: "aws_route_table_association.my_route_table_association" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-12-17T15:25:07.061+0530 [DEBUG] ProviderTransformer: "null_resource.run_script" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/null"]
+2026-12-17T15:25:07.061+0530 [DEBUG] ProviderTransformer: "aws_security_group.my_security_group" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-12-17T15:25:07.061+0530 [DEBUG] ProviderTransformer: "aws_route_table.my_route_table" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-12-17T15:25:07.061+0530 [DEBUG] ProviderTransformer: "aws_key_pair.my_key" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-12-17T15:25:07.061+0530 [DEBUG] ProviderTransformer: "aws_subnet.my_subnet" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-12-17T15:25:07.061+0530 [DEBUG] ProviderTransformer: "aws_vpc.my_vpc" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-12-17T15:25:07.061+0530 [DEBUG] ProviderTransformer: "aws_route.my_route" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-12-17T15:25:07.061+0530 [DEBUG] ProviderTransformer: "aws_instance.my_instance" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-12-17T15:25:07.148+0530 [DEBUG] ReferenceTransformer: "aws_route_table_association.my_route_table_association" references: [aws_route_table.my_route_table aws_subnet.my_subnet]
+2026-12-17T15:25:07.148+0530 [DEBUG] ReferenceTransformer: "aws_route_table_association.my_route_table_association" references: aws_route_table.my_route_table
+2026-12-17T15:25:07.148+0530 [DEBUG] ReferenceTransformer: "aws_route_table_association.my_route_table_association" references: aws_subnet.my_subnet
+2026-12-17T15:25:07.148+0530 [DEBUG] ReferenceTransformer: "null_resource.run_script" references: []
+2026-12-17T15:25:07.164+0530 [DEBUG] ReferenceTransformer: "provider[\"registry.terraform.io/hashicorp/aws\"]" references: []
+2026-12-17T15:25:07.164+0530 [DEBUG] ReferenceTransformer: "aws_vpc.my_vpc" references: []
+2026-12-17T15:25:07.164+0530 [DEBUG] ReferenceTransformer: "aws_security_group.my_security_group" references: [aws_vpc.my_vpc]
+2026-12-17T15:25:07.164+0530 [DEBUG] ReferenceTransformer: "aws_security_group.my_security_group" references: aws_vpc.my_vpc
+2026-12-17T15:25:07.164+0530 [DEBUG] ReferenceTransformer: "aws_route_table.my_route_table" references: [aws_vpc.my_vpc]
+2026-12-17T15:25:07.164+0530 [DEBUG] ReferenceTransformer: "aws_route_table.my_route_table" references: aws_vpc.my_vpc
+2026-12-17T15:25:07.164+0530 [DEBUG] ReferenceTransformer: "aws_route.my_route" references: [aws_route_table.my_route_table aws_internet_gateway.my_igw]
+2026-12-17T15:25:07.164+0530 [DEBUG] ReferenceTransformer: "aws_route.my_route" references: aws_route_table.my_route_table
+2026-12-17T15:25:07.171+0530 [DEBUG] ReferenceTransformer: "aws_route.my_route" references: aws_internet_gateway.my_igw
+2026-12-17T15:25:07.171+0530 [DEBUG] ReferenceTransformer: "aws_instance.my_instance" references: [aws_key_pair.my_key aws_security_group.my_security_group aws_subnet.my_subnet]
+2026-12-17T15:25:07.171+0530 [DEBUG] ReferenceTransformer: "aws_instance.my_instance" references: aws_key_pair.my_key
+2026-12-17T15:25:07.171+0530 [DEBUG] ReferenceTransformer: "aws_instance.my_instance" references: aws_security_group.my_security_group
+2026-12-17T15:25:07.171+0530 [DEBUG] ReferenceTransformer: "aws_instance.my_instance" references: aws_subnet.my_subnet
+2026-12-17T15:25:07.171+0530 [DEBUG] ReferenceTransformer: "aws_key_pair.my_key" references: []
+2026-12-17T15:25:07.171+0530 [DEBUG] ReferenceTransformer: "provider[\"registry.terraform.io/hashicorp/null\"]" references: []
+2026-12-17T15:25:07.171+0530 [DEBUG] ReferenceTransformer: "aws_subnet.my_subnet" references: [aws_vpc.my_vpc]
+2026-12-17T15:25:07.171+0530 [DEBUG] ReferenceTransformer: "aws_subnet.my_subnet" references: aws_vpc.my_vpc
+2026-12-17T15:25:07.171+0530 [DEBUG] ReferenceTransformer: "aws_internet_gateway.my_igw" references: [aws_vpc.my_vpc]
+2026-12-17T15:25:07.171+0530 [DEBUG] ReferenceTransformer: "aws_internet_gateway.my_igw" references: aws_vpc.my_vpc
+2026-12-17T15:25:07.228+0530 [DEBUG] Starting graph walk: walkValidate
+2026-12-17T15:25:07.308+0530 [DEBUG] created provider logger: level=debug
+2026-12-17T15:25:07.308+0530 [INFO]  provider: configuring client automatic mTLS
+2026-12-17T15:25:07.375+0530 [DEBUG] provider: starting plugin: path=.terraform/providers/registry.terraform.io/hashicorp/aws/6.75.0/windows_amd64/terraform-provider-aws_v6.75.0_x5.exe args=[".terraform/providers/registry.terraform.io/hashicorp/aws/6.75.0/windows_amd64/terraform-provider-aws_v6.75.0_x5.exe"]
+2026-12-17T15:25:07.386+0530 [DEBUG] provider: plugin started: path=.terraform/providers/registry.terraform.io/hashicorp/aws/6.75.0/windows_amd64/terraform-provider-aws_v6.75.0_x5.exe pid=6536
+2026-12-17T15:25:07.386+0530 [DEBUG] provider: waiting for RPC address: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.75.0/windows_amd64/terraform-provider-aws_v6.75.0_x5.exe
+2026-12-17T15:25:08.213+0530 [DEBUG] provider.terraform-provider-aws_v6.75.0_x5.exe: Starting github.com/hashicorp/terraform-provider-aws@6.75.0 (go1.27.4)...
+2026-12-17T15:25:08.219+0530 [DEBUG] provider.terraform-provider-aws_v6.75.0_x5.exe: Creating Terraform AWS Provider (SDKv2-style)...
+2026-12-17T15:25:08.219+0530 [DEBUG] provider.terraform-provider-aws_v6.75.0_x5.exe: Initializing Terraform AWS Provider (SDKv2-style)...
+2026-12-17T15:25:08.224+0530 [DEBUG] provider.terraform-provider-aws_v6.75.0_x5.exe: Creating Terraform AWS Provider (Framework-style)...
+2026-12-17T15:25:08.224+0530 [DEBUG] provider.terraform-provider-aws_v6.75.0_x5.exe: Initializing Terraform AWS Provider (Framework-style)...
+2026-12-17T15:25:08.228+0530 [DEBUG] provider.terraform-provider-aws_v6.75.0_x5.exe: configuring server automatic mTLS: timestamp="2026-12-17T15:25:08.227+0530"
+2026-12-17T15:25:08.239+0530 [DEBUG] provider.terraform-provider-aws_v6.75.0_x5.exe: plugin address: address=127.0.0.1:10000 network=tcp timestamp="2026-12-17T15:25:08.238+0530"
+2026-12-17T15:25:08.239+0530 [DEBUG] provider: using plugin: version=5
+2026-12-17T15:25:08.247+0530 [DEBUG] created provider logger: level=debug
+2026-12-17T15:25:08.247+0530 [INFO]  provider: configuring client automatic mTLS
+2026-12-17T15:25:08.251+0530 [DEBUG] provider: starting plugin: path=.terraform/providers/registry.terraform.io/hashicorp/null/3.3.2/windows_amd64/terraform-provider-null_v3.3.2_x5.exe args=[".terraform/providers/registry.terraform.io/hashicorp/null/3.3.2/windows_amd64/terraform-provider-null_v3.3.2_x5.exe"]
+2026-12-17T15:25:08.309+0530 [DEBUG] provider: plugin started: path=.terraform/providers/registry.terraform.io/hashicorp/null/3.3.2/windows_amd64/terraform-provider-null_v3.3.2_x5.exe pid=16836
+2026-12-17T15:25:08.309+0530 [DEBUG] provider: waiting for RPC address: plugin=.terraform/providers/registry.terraform.io/hashicorp/null/3.3.2/windows_amd64/terraform-provider-null_v3.3.2_x5.exe
+2026-12-17T15:25:08.326+0530 [INFO]  provider.terraform-provider-null_v3.3.2_x5.exe: configuring server automatic mTLS: timestamp="2026-12-17T15:25:08.326+0530"
+2026-12-17T15:25:08.339+0530 [DEBUG] provider: using plugin: version=5
+2026-12-17T15:25:08.339+0530 [DEBUG] provider.terraform-provider-null_v3.3.2_x5.exe: plugin address: address=127.0.0.1:10001 network=tcp timestamp="2026-12-17T15:25:08.339+0530"
+2026-12-17T15:25:08.701+0530 [ERROR] vertex "null_resource.run_script" error: Invalid reference
+2026-12-17T15:25:08.701+0530 [ERROR] vertex "null_resource.run_script" error: Reference to undeclared resource
+2026-12-17T15:25:09.488+0530 [DEBUG] provider.stdio: received EOF, stopping recv loop: err="rpc error: code = Unavailable desc = error reading from server: EOF"
+2026-12-17T15:25:09.573+0530 [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.75.0/windows_amd64/terraform-provider-aws_v6.75.0_x5.exe id=6536
+2026-12-17T15:25:09.711+0530 [DEBUG] provider: plugin exited
+[31m╷[0m[0m
+[31m│[0m [0m[1m[31mError: [0m[0m[1mReference to undeclared resource[0m
+[31m│[0m [0m
+[31m│[0m [0m[0m  on main.tf line 147, in resource "null_resource" "run_script":
+[31m│[0m [0m 147:     host        = [4maws_instance.server[0m.public.ip[0m
+[31m│[0m [0m
+[31m│[0m [0mA managed resource "aws_instance" "server" has not been declared in the
+[31m│[0m [0mroot module.
+[31m╵[0m[0m
+[31m╷[0m[0m
+[31m│[0m [0m[1m[31mError: [0m[0m[1mInvalid reference[0m
+[31m│[0m [0m
+[31m│[0m [0m[0m  on main.tf line 148, in resource "null_resource" "run_script":
+[31m│[0m [0m 148:     user        = [4mec2-user[0m[0m
+[31m│[0m [0m
+[31m│[0m [0mA reference to a resource type must be followed by at least one attribute
+[31m│[0m [0maccess, specifying the resource name.
+[31m╵[0m[0m
+2026-12-17T15:25:10.169+0530 [DEBUG] provider.stdio: received EOF, stopping recv loop: err="rpc error: code = Unavailable desc = error reading from server: EOF"
+2026-12-17T15:25:10.183+0530 [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/hashicorp/null/3.3.2/windows_amd64/terraform-provider-null_v3.3.2_x5.exe id=16836
+2026-12-17T15:25:10.317+0530 [DEBUG] provider: plugin exited
